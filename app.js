@@ -5,7 +5,7 @@ function makePyramids() {
   document.querySelectorAll(".pyramids").forEach((pyramid) => pyramid.remove());
 
   // random number of pyramids +1 between 1 and number multiplied
-  const pyramidCount = Math.floor(Math.random() * 17500) + 1;
+  const pyramidCount = Math.floor(Math.random() * 50) + 1;
 
   for (let i = 0; i < pyramidCount; i++) {
     const pyramid = document.createElement("div");
